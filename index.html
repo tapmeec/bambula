@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bambula Ecuador | Sleepwear & Pijamas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-sand: #E3D9CE;
+      --bg-cream: #F7F4F0;
+      --espresso: #3B2418;
+      --espresso-hover: #29180F;
+      --taupe-border: #C4B5A5;
+      --muted-brown: #6E5849;
+    }
+
+    body {
+      background-color: var(--bg-sand);
+      background-image: radial-gradient(circle at top, #EBE3DA 0%, #E3D9CE 65%, #D9CEC2 100%);
+      color: var(--espresso);
+      font-family: 'Montserrat', sans-serif;
+      min-height: 100dvh;
+    }
+
+    .btn-primary-bambula {
+      background-color: var(--espresso);
+      color: var(--bg-cream);
+      border: 1px solid var(--espresso);
+      transition: all 0.22s ease;
+    }
+
+    .btn-primary-bambula:hover {
+      background-color: var(--espresso-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(59, 36, 24, 0.18);
+    }
+
+    .btn-secondary-bambula {
+      background-color: rgba(247, 244, 240, 0.72);
+      color: var(--espresso);
+      border: 1px solid var(--taupe-border);
+      backdrop-filter: blur(4px);
+      transition: all 0.22s ease;
+    }
+
+    .btn-secondary-bambula:hover {
+      background-color: var(--espresso);
+      color: var(--bg-cream);
+      border-color: var(--espresso);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px rgba(59, 36, 24, 0.12);
+    }
+
+    .btn-secondary-bambula:hover .icon-circle {
+      background-color: rgba(247, 244, 240, 0.15);
+      color: var(--bg-cream);
+    }
+
+    .icon-circle {
+      background-color: rgba(59, 36, 24, 0.08);
+      color: var(--espresso);
+      transition: all 0.22s ease;
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center px-5 py-5 selection:bg-[#3B2418] selection:text-[#F7F4F0]">
+
+  <main class="w-full max-w-[390px] flex flex-col items-center">
+    
+    <!-- Logo Circular Ajustado -->
+    <div class="w-32 h-32 rounded-full overflow-hidden border border-[#C4B5A5] shadow-sm bg-[#DDD3C7] flex items-center justify-center p-3.5 mb-3">
+      <img 
+        src="logobambula.png" 
+        alt="Bambula Ecuador Logo" 
+        class="w-full h-full object-contain scale-105"
+      />
+    </div>
+
+    <!-- Eslogan -->
+    <p class="text-[11px] tracking-[0.16em] uppercase text-[#5A4538] text-center mb-4 font-medium">
+      Sueña con comodidad y estilo
+    </p>
+
+    <!-- Lista de Botones -->
+    <div class="w-full flex flex-col gap-2.5">
+
+      <!-- 1. Guardar Contacto (vCard) -->
+      <button 
+        onclick="descargarVCardBambula()" 
+        class="btn-primary-bambula w-full rounded-full py-2.5 px-4 flex items-center justify-between cursor-pointer shadow-sm"
+      >
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-8 rounded-full bg-[#F7F4F0]/15 flex items-center justify-center text-sm">
+            <i class="fa-solid fa-address-book"></i>
+          </span>
+          <div class="text-left">
+            <p class="text-xs font-semibold tracking-wider uppercase">Guardar Contacto</p>
+            <p class="text-[10px] text-[#E3D9CE]/85 font-light">Agrega Bambula a tu app de contactos</p>
+          </div>
+        </div>
+        <i class="fa-solid fa-download text-xs opacity-80"></i>
+      </button>
+
+      <!-- 2. WhatsApp -->
+      <a 
+        href="https://wa.me/593987292404?text=Hola%20Bambula%20Ecuador%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20sus%20pijamas" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="btn-secondary-bambula w-full rounded-full py-2.5 px-4 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <span class="icon-circle w-8 h-8 rounded-full flex items-center justify-center text-base">
+            <i class="fa-brands fa-whatsapp"></i>
+          </span>
+          <div class="text-left">
+            <p class="text-xs font-semibold tracking-wider uppercase">WhatsApp</p>
+            <p class="text-[10px] opacity-75 font-normal">Pedidos y atención personalizada</p>
+          </div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-[11px] opacity-60"></i>
+      </a>
+
+      <!-- 3. Catálogo / Página Web -->
+      <a 
+        href="https://bambulaecuador.netlify.app/" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="btn-secondary-bambula w-full rounded-full py-2.5 px-4 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <span class="icon-circle w-8 h-8 rounded-full flex items-center justify-center text-sm">
+            <i class="fa-solid fa-bag-shopping"></i>
+          </span>
+          <div class="text-left">
+            <p class="text-xs font-semibold tracking-wider uppercase">Catálogo Web</p>
+            <p class="text-[10px] opacity-75 font-normal">Explora nuestra colección online</p>
+          </div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-[11px] opacity-60"></i>
+      </a>
+
+      <!-- 4. Instagram -->
+      <a 
+        href="https://www.instagram.com/bambulaec/" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="btn-secondary-bambula w-full rounded-full py-2.5 px-4 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <span class="icon-circle w-8 h-8 rounded-full flex items-center justify-center text-base">
+            <i class="fa-brands fa-instagram"></i>
+          </span>
+          <div class="text-left">
+            <p class="text-xs font-semibold tracking-wider uppercase">Instagram</p>
+            <p class="text-[10px] opacity-75 font-normal">@bambulaec</p>
+          </div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-[11px] opacity-60"></i>
+      </a>
+
+      <!-- 5. Facebook -->
+      <a 
+        href="https://www.facebook.com/share/1RUiAiCEHa/?mibextid=wwXIfr" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="btn-secondary-bambula w-full rounded-full py-2.5 px-4 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <span class="icon-circle w-8 h-8 rounded-full flex items-center justify-center text-sm">
+            <i class="fa-brands fa-facebook-f"></i>
+          </span>
+          <div class="text-left">
+            <p class="text-xs font-semibold tracking-wider uppercase">Facebook</p>
+            <p class="text-[10px] opacity-75 font-normal">Bambula Ecuador</p>
+          </div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-[11px] opacity-60"></i>
+      </a>
+
+      <!-- 6. TikTok -->
+      <a 
+        href="https://www.tiktok.com/@bambulaec" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="btn-secondary-bambula w-full rounded-full py-2.5 px-4 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <span class="icon-circle w-8 h-8 rounded-full flex items-center justify-center text-sm">
+            <i class="fa-brands fa-tiktok"></i>
+          </span>
+          <div class="text-left">
+            <p class="text-xs font-semibold tracking-wider uppercase">TikTok</p>
+            <p class="text-[10px] opacity-75 font-normal">@bambulaec</p>
+          </div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-[11px] opacity-60"></i>
+      </a>
+
+    </div>
+
+    <!-- Footer Tap Me con ancho w-36 -->
+    <footer class="mt-2.5 flex flex-col items-center">
+      <button 
+        onclick="descargarVCardTapMe()" 
+        title="Conoce las tarjetas digitales NFC Tap Me"
+        class="opacity-85 hover:opacity-100 transition-opacity cursor-pointer"
+      >
+        <img src="logotapme.png" alt="Tap Me NFC" class="w-36 h-auto object-contain" />
+      </button>
+    </footer>
+
+  </main>
+
+  <script>
+    function descargarVCardBambula() {
+      const vcard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'N:Ecuador;Bambula;;;',
+        'FN:Bambula Ecuador - Pijamas',
+        'ORG:Bambula Ecuador',
+        'TITLE:Comfy Sleepwear Collection',
+        'TEL;TYPE=CELL,VOICE:+593987292404',
+        'URL:https://bambulaecuador.netlify.app/',
+        'X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/bambulaec/',
+        'X-SOCIALPROFILE;TYPE=facebook:https://www.facebook.com/share/1RUiAiCEHa/?mibextid=wwXIfr',
+        'NOTE:Sueña con comodidad y estilo | Pijamas exclusivas en Ecuador.',
+        'END:VCARD'
+      ].join('\n');
+
+      const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Bambula_Ecuador.vcf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function descargarVCardTapMe() {
+      const vcard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'N:Barreiro;Juliana;;;',
+        'FN:Juliana Barreiro TAPME tarjetas nfc',
+        'ORG:TAPME tarjetas digitales NFC',
+        'TEL;TYPE=CELL,VOICE:+593988725270',
+        'URL:https://www.instagram.com/tapme.ec/',
+        'NOTE:Tarjetas digitales NFC personalizadas. Toca con tu celular para compartir tus redes y contacto al instante sin imprimir papel.',
+        'END:VCARD'
+      ].join('\n');
+
+      const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'TAPME_Juliana_Barreiro.vcf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
